@@ -1,6 +1,6 @@
  Java
 
-# Day 1 – Java Basics
+Day 1 – Java Basics
 
 Topics Learned
 
