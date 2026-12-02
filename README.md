@@ -1,4 +1,4 @@
- Java
+ java
 
 Day 1 – Java Basics
 
