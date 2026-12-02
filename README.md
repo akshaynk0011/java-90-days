@@ -26,8 +26,7 @@ Topics Learned
 
 
 Day 2 – Loops and Pattern Programs
-
-## Topics Learned
+Topics Learned
 
 * for Loop
 * while Loop
