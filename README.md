@@ -11,7 +11,7 @@ Topics Learned
 * Operators in Java
 * Comments and Coding Standards
 
-## Programs Completed
+Programs Completed
 
 1. Hello World
 2. Print Personal Information
