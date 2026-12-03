@@ -34,7 +34,7 @@ Topics Learned
 * Nested Loops
 * Pattern Printing Basics
 
-## Programs Completed
+Programs Completed
 
 1. Print Numbers 1 to 100
 2. Sum of Natural Numbers
@@ -47,7 +47,7 @@ Topics Learned
 9. Fibonacci Series
 10. Prime Number Check
 
-## Pattern Programs
+Pattern Programs
 
 * Right Triangle
 * Inverted Triangle
@@ -57,7 +57,7 @@ Topics Learned
 
 
 
-# Day 3 – Conditional Statements and Switch Case
+ Day 3 – Conditional Statements and Switch Case
 
 ## Topics Learned
 
