@@ -47,8 +47,7 @@ Programs Completed
 9. Fibonacci Series
 10. Prime Number Check
 
-Pattern Programs
-
+Pattern Program
 * Right Triangle
 * Inverted Triangle
 * Square Pattern
