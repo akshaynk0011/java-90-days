@@ -27,12 +27,11 @@ Programs Completed
 
 Day 2 – Loops and Pattern Programs
 Topics Learned
-
-* for Loop
-* while Loop
-* do-while Loop
-* Nested Loops
-* Pattern Printing Basics
+ for Loop
+ while Loop
+ do-while Loop
+ Nested Loops
+ Pattern Printing Basics
 
 Programs Completed
 
