@@ -42,7 +42,7 @@ Programs Completed
 3. Multiplication Table
 4. Factorial of a Number
 5. Reverse a Number
-6. Count Digits
+6. Count Digit
 7. Palindrome Number
 8. Armstrong Number
 9. Fibonacci Series
